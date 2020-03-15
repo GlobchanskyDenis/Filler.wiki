@@ -12,6 +12,8 @@ Filler - это алгоритмическая игра для соревнов�
 
 Есть временное ограничение - игрок должен ходить не более 2-х секунд, иначе он считается проигравшим.
 
+![Scene 1](https://github.com/GlobchanskyDenis/Filler/blob/master/screenshot_1.png)
+
 ## Алгоритм
 
 Алгоритм простой и эффективный - это так называемая heat map - бэктрэкингом просчитывается оптимальный ход при котором игрок ставит фигуру как можно ближе к сопернику и таким образом пытается его окружить, тем самым не давая ему ставить новые фигуры.
@@ -19,6 +21,10 @@ Filler - это алгоритмическая игра для соревнов�
 ## Как использовать программу
 
 * Скомпилируйте проект. Для визуализации используется школьная библиотека mlx, которая использует openGL
-* Запустите проект: ./filler_vm -p1 <player1.filler> -p2 <player2.filler> -f <map_file>
+* Запустите проект: `./filler_vm -p1 <player1.filler> -p2 <player2.filler> -f <map_file>`
 * Смотрите за результатом
 * При помощи Makefile можно запустить визуализацию. Введите в терминале: make filler
+
+![Scene 2](https://github.com/GlobchanskyDenis/Filler/blob/master/screenshot_2.png)
+
+![Scene 3](https://github.com/GlobchanskyDenis/Filler/blob/master/screenshot_3.png)
